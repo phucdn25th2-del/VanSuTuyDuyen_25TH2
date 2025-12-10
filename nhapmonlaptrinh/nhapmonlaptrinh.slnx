@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="buoi12/buoi12.vcxproj" />
+  <Project Path="buoi12/buoi12.vcxproj" Id="62b15920-be1f-489c-ad8f-02db7f33d09c" />
 </Solution>
